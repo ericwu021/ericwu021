@@ -1,39 +1,39 @@
 # Eric Wu
 
-**Data & AI Leader · Founder of Agentic BI · Shanghai**
+**Data & AI Leader · Agentic Systems Architect & Builder · Shanghai**
 
-I lead data and AI for Bayer Consumer Health China. I manage the data and analytics budget, set investment priorities and coordinate delivery across business units and IT. Over 12 years at Bayer, I have worked in manufacturing engineering, commercial management and analytics. I build tools for decisions I know firsthand, from allocating brand investment to choosing which stores need attention.
+I design and build AI systems that change how businesses make decisions and get work done. I set the strategy, shape the operating model, write core software and lead teams through rollout.
 
-[Contact me about data and AI leadership or product collaboration](mailto:ericwu.sh021@gmail.com)
+My work draws on 12+ years across manufacturing engineering, commercial management and enterprise technology. I have managed sales and key accounts, built industrial systems and created an enterprise AI platform from the ground up. That experience connects the economics of a decision with the architecture and organization needed to act on it.
 
-## Agentic BI
+## Strategy, architecture and execution
 
-I founded Agentic BI and lead its design, engineering and rollout. I led our BI transition from Excel to Power BI and then to web applications. Today, colleagues use the same metric definitions to review performance, ask questions and plan work in the field.
+**Choose where AI should change the business.** I set investment priorities, assess opportunities with commercial and finance leaders, and develop the teams and data foundations to deliver them. My work has taken commercial analytics from Excel and Power BI to an enterprise AI platform supporting decisions and frontline action.
 
-![Agentic BI product demo with synthetic data](assets/agentic-bi-demo.gif?v=sample2)
+**Design the work around the decision.** I connect media investment, keyword bidding and store availability in one operating model: when demand rises but stock is short, replenish before increasing bids. I build workflows that preserve ownership, reasons for decisions and execution results, so the next decision can use what the team learned.
 
-**Commercial and financial decisions.** Finance and commercial teams compare brand investment with shipments, channel sales and retail sell-through. On Meituan, for example, teams review advertising and promotion spend alongside sell-out. Mapping the same products across offline retail, online-to-offline (O2O), traditional e-commerce and social e-commerce helps teams distinguish price changes from volume growth.
+**Build the system behind it.** I designed Agentic BI's architecture and built a reusable agent harness connecting language models to enterprise data, business rules and workflows. I write and review the applications, APIs and MCP tools, with shared metric definitions, scoped access and traceable tool results. The engineering spans TypeScript, React, Next.js, Node.js, SQL, DuckDB and Redis.
 
-**Retail pharmacy data.** I introduced Meituan listing and stockout data to guide daily replenishment, then brought in drug traceability data to follow products from shipment through store receipt to sell-through.
+## Agentic BI Framework
 
-### How teams use Super Intelligence (SI)
+An open-source TypeScript framework I created and maintain for analytics, AI assistance and operational workflows. Explore the implementation, or follow a decision in the browser.
 
-- **Ask SI.** Field and office teams ask questions in plain language and trace the answers to the underlying data. Their existing access permissions apply.
-- **Product innovation.** I designed and built Q, a shared workspace where teams refine product proposals. SI draws on internal data, external research and team discussions to update milestones and link decisions to evidence.
-- **Daily store replenishment.** Field representatives log store plans and actions. The platform compares results with each store’s baseline, and SI uses that feedback to recommend where to focus next.
-- **Meituan O2O operations.** SI proposes work orders for keyword bids and replenishment. Operators accept or decline each order and record why. SI reviews accepted orders daily to refine its recommendations.
+[**Source code →**](https://github.com/ericwu021/agentic-bi) · [**Interactive demo →**](https://ericwu021.github.io/agentic-bi/) · [Architecture](https://github.com/ericwu021/agentic-bi/blob/main/docs/architecture.md)
 
-[Explore Enterprise Solutions →](https://www.ericwu.xyz/enterprise)
+- **Explain a result.** Trace a revenue change through shared calculations and the agent's tool evidence.
+- **Turn analysis into action.** Compare keyword economics with stock, review a work order, and record a decision and its outcome.
+- **Keep the team's knowledge.** Use Project Mgt to connect discussions, versioned outputs and decisions to their original sources.
 
-## Engineering
+[![Agentic BI Framework: O2O keyword trends, investment and cost ratios using fictional data](https://raw.githubusercontent.com/ericwu021/agentic-bi/main/docs/assets/keywords.png)](https://ericwu021.github.io/agentic-bi/?view=delivery&tab=keywords)
 
-I build the web interfaces, backend APIs and Model Context Protocol (MCP) tools that SI agents use. My stack includes TypeScript, JavaScript, React, Next.js, Node.js, SQL Server and MySQL. For reporting performance, I use precomputed DuckDB snapshots, Redis caching and cache prewarming.
+The public demo uses fictional data and local rules, with changes stored in your browser. The local application supports an optional model connection. It demonstrates the workflows without exposing enterprise data.
 
-## Background
+## Experience and research
 
-- **2024–present** · Sr. Commercial AI Platform Manager, Bayer Consumer Health China.
-- **2019–2024** · Data insights and project management at Bayer Consumer Health China, including sales management and national key account responsibilities.
-- **2014–2019** · Process Control and MES Engineer, Bayer Technology & Engineering Services.
-- **Research** · PhD candidate in Electronics & Information at East China University of Science and Technology, studying the governance of AI-driven business intelligence.
+I currently lead data and AI strategy for Bayer Consumer Health China as Sr. Commercial AI Platform Manager, with responsibility for investment priorities and delivery across business and IT teams. Earlier roles span commercial analytics, regional sales, national key accounts, process control and manufacturing execution systems.
+
+I am a PhD candidate in Electronics & Information at East China University of Science and Technology, researching the governance of AI-driven business intelligence.
+
+[Contact me about data and AI leadership, building products or collaboration →](mailto:ericwu.sh021@gmail.com)
 
 <sub>All rights reserved, subject to the exceptions in [Rights and permissions](https://github.com/ericwu021/ericwu021/blob/main/COPYRIGHT.md). For reuse permission, contact [Eric Wu](mailto:ericwu.sh021@gmail.com).</sub>
